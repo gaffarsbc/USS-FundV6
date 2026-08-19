@@ -1,0 +1,27 @@
+# Client Feedback Implementation Checklist
+
+- [x] Replaced the website logo with the new client-supplied transparent SVG.
+- [x] Replaced Lee Wallace's profile image with the supplied portrait and presented him as Mr. Lee C. Wallace, Founder.
+- [x] Replaced the previous Zeffy destination with `donate-to-change-lives-21399` everywhere.
+- [x] Made `$4,000,000 CAMPUS CAMPAIGN` unmistakable and removed any `$0.0M` presentation.
+- [x] Added goal, purpose and launch-status language for the campus campaign.
+- [x] Added and strengthened “From One Home to a Community Vision,” including the 2018 history and scalable-campus direction.
+- [x] Added the exact approved Mission and Vision statements to the About page.
+- [x] Added Accountability, Excellence, Integrity and Community Empowerment with the approved descriptions.
+- [x] Added the United Social Services Inc. (USS) 3’s motto: Safe, Supported and Stable with the approved definitions.
+- [x] Strengthened Pathways to Home with definitive continuum language.
+- [x] Expanded all six “Who We Serve” audiences with donor-readable descriptions.
+- [x] Added “Integrated. Community-centered. Built for scale.” and the eight-part organizational framework.
+- [x] Organized the fundraising architecture around Serve People Today, Build for Tomorrow and Strengthen United Social Services Inc. (USS).
+- [x] Preserved the institutional, compassionate and forward-looking tone requested by the client.
+- [x] Uses the full name United Social Services Inc. (USS) throughout organizational and legal copy.
+- [x] Added confirmed Facebook, Instagram, LinkedIn, address, phone, Amazon and Walmart destinations.
+- [x] Routes website inquiries to `lwallace@usstx.org` through visitor-controlled email links/forms.
+- [x] Uses an African American family visual in the home hero.
+- [x] Replaced repeated content imagery with a duplicate-free assignment: every displayed mission photograph has one site-wide visual slot.
+- [x] Added lightweight, always-on image carousels, campaign animation, scroll reveal and smoother button interactions.
+- [x] Removed the reduced-motion override so animations remain visible under every device motion setting.
+- [x] Added visible carousel arrows, slide dots and progress indicators.
+- [x] Enlarged the navigation logo and proportionally increased the organization heading and subheading.
+- [x] Optimized JPEG delivery and changed carousels to load the active slide first, then preload the next slide.
+- [x] Added responsive mobile navigation and layouts.

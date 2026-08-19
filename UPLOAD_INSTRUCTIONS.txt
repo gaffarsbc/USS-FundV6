@@ -1,0 +1,22 @@
+USS Visual Enhanced Final — GitHub Web Flat COMPLETE
+
+1. Extract this ZIP.
+2. Open the `USS_Visual_Enhanced_Final_GitHub_Ready_Flat_COMPLETE` folder.
+3. Upload EVERY file inside that folder to the ROOT of your GitHub repository.
+4. Do not create the app/public/scripts/worker folders manually. `restore-project.mjs` recreates the original nested structure during the Cloudflare build.
+5. Do not omit documentation, images, SVGs, tests, DB/example files, package-lock.json, or the restore script. This COMPLETE package preserves every original file.
+
+Cloudflare Workers Builds settings:
+Build command:
+  npm run build
+
+Deploy command:
+  npx wrangler deploy --config dist/server/wrangler.json
+
+Root directory:
+  Leave blank when the uploaded files are at repository root.
+
+Node requirement:
+  >=22.13.0
+
+The package.json deploy script is also mapped to the same explicit Wrangler config.
